@@ -3,13 +3,13 @@
 
 using namespace std;
 
-// string processRequest(string input) 
 string processRequest(const string& input)
 {
     return "Processed: " + input;
 }
 
-int main() {
-    cout << processRequest("hello");
+int main(int argc, char* argv[]) {
+    const string input = argc > 1 ? argv[1] : "hello";
+    cout << processRequest(input);
     return 0;
 }
